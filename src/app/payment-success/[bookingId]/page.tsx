@@ -15,7 +15,6 @@ import {
   ArrowLeft,
   Calendar,
   MapPin,
-  Clock,
   Sparkles,
 } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
